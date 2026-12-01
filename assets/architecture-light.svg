@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="Kinta Collective System Architecture: Silo, Substrate, Mycelium, Formic, Spore">
+  <defs>
+    <style>
+      .sans { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'DM Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer archival paper frame -->
+  <rect x="0.5" y="0.5" width="879" height="217" rx="2" fill="#f8f7f1" stroke="#dedbd2" stroke-width="1"/>
+
+  <!-- Header strip -->
+  <rect x="1" y="1" width="878" height="36" fill="#f0eee6"/>
+  <line x1="0" y1="37" x2="880" y2="37" stroke="#dedbd2" stroke-width="1"/>
+  <text x="20" y="23" class="mono" font-size="9.5" font-weight="500" fill="#302d29" letter-spacing="0.12em">SYSTEM ARCHITECTURE  //  PERSONAL AGENT MICROCLOUD</text>
+  <circle cx="770" cy="19.5" r="3" fill="#7d8067"/>
+  <text x="780" y="23" class="mono" font-size="9" fill="#6e6a62" letter-spacing="0.1em">05 MODULES</text>
+
+  <!-- Connectors between cards -->
+  <g stroke="#b8b3a6" stroke-width="1.2" fill="none">
+    <line x1="172" y1="126" x2="188" y2="126"/><path d="M184 122 L189 126 L184 130"/>
+    <line x1="344" y1="126" x2="360" y2="126"/><path d="M356 122 L361 126 L356 130"/>
+    <line x1="516" y1="126" x2="532" y2="126"/><path d="M528 122 L533 126 L528 130"/>
+    <line x1="688" y1="126" x2="704" y2="126"/><path d="M700 122 L705 126 L700 130"/>
+  </g>
+
+  <!-- 01 SILO -->
+  <g transform="translate(20, 56)">
+    <rect x="0" y="0" width="152" height="140" fill="#f0eee6" stroke="#dedbd2" stroke-width="1"/>
+    <path d="M0 8 L0 0 L8 0 M144 0 L152 0 L152 8 M0 132 L0 140 L8 140 M144 140 L152 140 L152 132" fill="none" stroke="#302d29" stroke-width="1.2"/>
+    <text x="12" y="20" class="mono" font-size="9.5" fill="#7d8067" letter-spacing="0.08em">01</text>
+    <circle cx="138" cy="16.5" r="3" fill="#d96d4a"/>
+    <text x="12" y="45" class="sans" font-size="16" font-weight="600" fill="#302d29">Silo</text>
+    <text x="12" y="62" class="mono" font-size="8.5" fill="#6e6a62" letter-spacing="0.08em">HARDWARE</text>
+    <line x1="12" y1="74" x2="140" y2="74" stroke="#d5d1c6" stroke-width="1"/>
+    <text x="12" y="94" class="mono" font-size="9" fill="#46423c">Ryzen CPU</text>
+    <text x="12" y="110" class="mono" font-size="9" fill="#46423c">Dual RTX 3060s</text>
+    <text x="12" y="126" class="mono" font-size="9" fill="#7d8067">Linbit storage</text>
+  </g>
+
+  <!-- 02 SUBSTRATE -->
+  <g transform="translate(192, 56)">
+    <rect x="0" y="0" width="152" height="140" fill="#f0eee6" stroke="#dedbd2" stroke-width="1"/>
+    <path d="M0 8 L0 0 L8 0 M144 0 L152 0 L152 8 M0 132 L0 140 L8 140 M144 140 L152 140 L152 132" fill="none" stroke="#302d29" stroke-width="1.2"/>
+    <text x="12" y="20" class="mono" font-size="9.5" fill="#7d8067" letter-spacing="0.08em">02</text>
+    <circle cx="138" cy="16.5" r="3" fill="#7d8067"/>
+    <text x="12" y="45" class="sans" font-size="16" font-weight="600" fill="#302d29">Substrate</text>
+    <text x="12" y="62" class="mono" font-size="8.5" fill="#6e6a62" letter-spacing="0.08em">MICROCLOUD OS</text>
+    <line x1="12" y1="74" x2="140" y2="74" stroke="#d5d1c6" stroke-width="1"/>
+    <text x="12" y="94" class="mono" font-size="9" fill="#46423c">Incus orchestrator</text>
+    <text x="12" y="110" class="mono" font-size="9" fill="#46423c">Immutable NixOS</text>
+    <text x="12" y="126" class="mono" font-size="9" fill="#7d8067">Nix sandboxes</text>
+  </g>
+
+  <!-- 03 MYCELIUM -->
+  <g transform="translate(364, 56)">
+    <rect x="0" y="0" width="152" height="140" fill="#f0eee6" stroke="#dedbd2" stroke-width="1"/>
+    <path d="M0 8 L0 0 L8 0 M144 0 L152 0 L152 8 M0 132 L0 140 L8 140 M144 140 L152 140 L152 132" fill="none" stroke="#302d29" stroke-width="1.2"/>
+    <text x="12" y="20" class="mono" font-size="9.5" fill="#7d8067" letter-spacing="0.08em">03</text>
+    <circle cx="138" cy="16.5" r="3" fill="#d96d4a"/>
+    <text x="12" y="45" class="sans" font-size="16" font-weight="600" fill="#302d29">Mycelium</text>
+    <text x="12" y="62" class="mono" font-size="8.5" fill="#6e6a62" letter-spacing="0.08em">WORKFLOW ENGINE</text>
+    <line x1="12" y1="74" x2="140" y2="74" stroke="#d5d1c6" stroke-width="1"/>
+    <text x="12" y="94" class="mono" font-size="9" fill="#46423c">GitOps-first CI/CD</text>
+    <text x="12" y="110" class="mono" font-size="9" fill="#46423c">Rust control plane</text>
+    <text x="12" y="126" class="mono" font-size="9" fill="#7d8067">Declarative YAML</text>
+  </g>
+
+  <!-- 04 FORMIC -->
+  <g transform="translate(536, 56)">
+    <rect x="0" y="0" width="152" height="140" fill="#f0eee6" stroke="#dedbd2" stroke-width="1"/>
+    <path d="M0 8 L0 0 L8 0 M144 0 L152 0 L152 8 M0 132 L0 140 L8 140 M144 140 L152 140 L152 132" fill="none" stroke="#302d29" stroke-width="1.2"/>
+    <text x="12" y="20" class="mono" font-size="9.5" fill="#7d8067" letter-spacing="0.08em">04</text>
+    <circle cx="138" cy="16.5" r="3" fill="#7d8067"/>
+    <text x="12" y="45" class="sans" font-size="16" font-weight="600" fill="#302d29">Formic</text>
+    <text x="12" y="62" class="mono" font-size="8.5" fill="#6e6a62" letter-spacing="0.08em">AGENT HARNESS</text>
+    <line x1="12" y1="74" x2="140" y2="74" stroke="#d5d1c6" stroke-width="1"/>
+    <text x="12" y="94" class="mono" font-size="9" fill="#46423c">Minimal agent loop</text>
+    <text x="12" y="110" class="mono" font-size="9" fill="#46423c">Rust-based core</text>
+    <text x="12" y="126" class="mono" font-size="9" fill="#7d8067">Local SLM ready</text>
+  </g>
+
+  <!-- 05 SPORE -->
+  <g transform="translate(708, 56)">
+    <rect x="0" y="0" width="152" height="140" fill="#f0eee6" stroke="#dedbd2" stroke-width="1"/>
+    <path d="M0 8 L0 0 L8 0 M144 0 L152 0 L152 8 M0 132 L0 140 L8 140 M144 140 L152 140 L152 132" fill="none" stroke="#302d29" stroke-width="1.2"/>
+    <text x="12" y="20" class="mono" font-size="9.5" fill="#7d8067" letter-spacing="0.08em">05</text>
+    <circle cx="138" cy="16.5" r="3" fill="#d96d4a"/>
+    <text x="12" y="45" class="sans" font-size="16" font-weight="600" fill="#302d29">Spore</text>
+    <text x="12" y="62" class="mono" font-size="8.5" fill="#6e6a62" letter-spacing="0.08em">UI ORCHESTRATOR</text>
+    <line x1="12" y1="74" x2="140" y2="74" stroke="#d5d1c6" stroke-width="1"/>
+    <text x="12" y="94" class="mono" font-size="9" fill="#46423c">Agent orchestration</text>
+    <text x="12" y="110" class="mono" font-size="9" fill="#46423c">Markdown notes</text>
+    <text x="12" y="126" class="mono" font-size="9" fill="#7d8067">FalkorDB graph</text>
+  </g>
+</svg>

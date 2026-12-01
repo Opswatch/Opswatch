@@ -73,6 +73,8 @@
 HOW I WORK  //  01 DISCOVER  →  02 MAP SYSTEMS  →  03 BUILD & PROTOTYPE  →  04 TEST & LEARN  →  05 ITERATE & SHIP
 ```
 
+<sub>Public GitHub experiments include [**kubelima**](https://github.com/Opswatch/kubelima) *(Rust · K8s cluster provisioning via Lima VMs)* and [**footloose-k3s**](https://github.com/Opswatch/footloose-k3s) *(Shell · k3s on Footloose)*.</sub>
+
 <br />
 
 <a href="https://kintacollective.co/">
